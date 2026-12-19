@@ -1,0 +1,119 @@
+{
+  "site": "https://btcmetrics.online/",
+  "generatedAt": "2026-12-19T06:37:23.107Z",
+  "onChainDataAsOf": "2026-12-18",
+  "basis": "Build-time snapshot. Price is the daily close (UTC) of onChainDataAsOf; in a browser the page then updates price, funding and open interest live. On-chain metrics are published once a day.",
+  "cyclePosition": {
+    "percentile": 5,
+    "label": "Deep value",
+    "meaning": "Rank of today's raw average within its own history, 0-100. Below 20 deep value, 20-40 accumulation, 40-60 mid-cycle, 60-80 heating up, above 80 overheated.",
+    "rawAverage": 13.5,
+    "signalsAveraged": 5,
+    "historyDays": 5632
+  },
+  "price": {
+    "usd": 45730.25,
+    "change24h": 0.019,
+    "allTimeHighUsd": 124824.45,
+    "drawdownFromAllTimeHigh": -0.6336
+  },
+  "signals": [
+    {
+      "key": "mayer",
+      "label": "Mayer Multiple",
+      "reading": 0.663,
+      "unit": "ratio",
+      "points": 0,
+      "verdict": "Deep value",
+      "scoresZeroAt": 0.7,
+      "scoresHundredAt": 2.4
+    },
+    {
+      "key": "mvrvZ",
+      "label": "MVRV Z-score",
+      "reading": -0.13,
+      "unit": "ratio",
+      "points": 0,
+      "verdict": "Deep value",
+      "scoresZeroAt": 0,
+      "scoresHundredAt": 7
+    },
+    {
+      "key": "static",
+      "label": "Fear & Greed",
+      "reading": 12,
+      "unit": "index",
+      "points": 12,
+      "verdict": "Deep value",
+      "scoresZeroAt": 0,
+      "scoresHundredAt": 100
+    },
+    {
+      "key": "funding",
+      "label": "Funding rate",
+      "reading": 0.562,
+      "unit": "bp",
+      "points": 26,
+      "verdict": "Accumulation",
+      "scoresZeroAt": -1,
+      "scoresHundredAt": 5
+    },
+    {
+      "key": "hashRibbon",
+      "label": "Miner commitment",
+      "reading": -1.848,
+      "unit": "pct",
+      "points": 29.7,
+      "verdict": "Accumulation",
+      "scoresZeroAt": -6,
+      "scoresHundredAt": 8
+    }
+  ],
+  "valuation": {
+    "mvrv": 0.919,
+    "mvrvZScore": -0.13,
+    "realizedPriceUsd": 49774,
+    "mayerMultiple": 0.663,
+    "ma50Usd": 60812.24,
+    "ma200dUsd": 68988.31,
+    "ma200wUsd": 68676.3
+  },
+  "sentiment": {
+    "fearGreedIndex": 12,
+    "fearGreedLabel": "Extreme Fear",
+    "fearGreed30DayAverage": 9.3
+  },
+  "leverage": {
+    "venue": "OKX",
+    "fundingRateBpPer8h": 0.56,
+    "fundingAnnualisedPct": 6.1,
+    "openInterestUsd": 1490618525,
+    "fundingHistoryVenue": "OKX"
+  },
+  "network": {
+    "hashRateEhPerSec": 790,
+    "hashRate30DayMean": 977.3,
+    "hashRate60DayMean": 995.7,
+    "hashRibbonSpreadPct": -1.85,
+    "coinsOnExchangesPctOfSupply": 11.86
+  },
+  "sources": [
+    {
+      "name": "Coin Metrics community API",
+      "license": "CC BY-NC — non-commercial"
+    },
+    {
+      "name": "alternative.me Fear & Greed Index",
+      "license": "free"
+    },
+    {
+      "name": "OKX public API",
+      "license": "funding and open interest recorded at build time"
+    },
+    {
+      "name": "Binance public API",
+      "license": "live price, funding and open interest, fetched by the browser"
+    }
+  ],
+  "disclaimer": "Information only, not investment advice. Heuristics drawn from four Bitcoin cycles."
+}
